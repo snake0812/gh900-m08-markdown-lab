@@ -45,7 +45,7 @@ console.log(greeting("GitHub Markdown"));
 - [ ] 完成 Pull Request 審查與合併
 
 ## 協作流程圖 (Mermaid)
-```MERMAID
+```mermaid
 flowchart LR
     A[建立功能分支] --> B[撰寫 Markdown 並預覽]
     B --> C[發起 Pull Request]
